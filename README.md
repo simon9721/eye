@@ -208,3 +208,6 @@ For questions, issues, or suggestions, please open an issue on GitHub.
 **Created:** 2025  
 **Author:** sh3qm  
 **Status:** Active Development
+
+## Using Your Own Data
+For a comprehensive workflow (loading CSV/binary captures, preprocessing, optimizing offset, performance tips, troubleshooting), see **USING_YOUR_DATA.md**.
